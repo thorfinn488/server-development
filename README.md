@@ -9,7 +9,7 @@ A comprehensive disaster preparedness and emergency management system designed f
 - **Interactive Quizzes** with immediate feedback and scoring
 - **Animated Simulations** for realistic disaster scenarios
 - **Region-specific Content** tailored to local disaster risks
-- **Age-appropriate Modules** (simplified for school kids, advanced for college students)
+
 
 ### Gamification System
 - **Badges & Achievements** for completing modules and milestones
